@@ -12,7 +12,7 @@ Full-stack engineer. I build software where two people doing the same thing at t
 
 The rest of the time I read. It is how I found out that most of what we call a hard distributed systems problem was solved badly by someone in 1978, and that the original paper is usually shorter than the blog post about it.
 
-## What I've built
+## 🛠 What I've built
 
 | Repo | What it is | The part worth reading |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ The rest of the time I read. It is how I found out that most of what we call a h
 | [interactive-data-storytelling](https://github.com/aasthasehrawat/interactive-data-storytelling) | Chaptered data stories in React and Flask, D3 charts, WebSocket updates. | Chart and paragraph stay in step, even mid-rewrite. |
 | [YogaFlow-Website](https://github.com/aasthasehrawat/YogaFlow-Website) | A React site for a yoga studio. | The only one you can click and use in ten seconds. Live at yoga-flow-website.vercel.app. |
 
-## The snake eats my commits
+## 🐍 The snake eats my commits
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake-dark.svg?v=2">
@@ -32,7 +32,7 @@ Real commits, real graph, one snake. Regenerated every night.
 
 If you read one thing, read `docs/adr` in seatlock: why the outbox, why the inventory model is one guarded statement, and why the saga is choreographed rather than orchestrated.
 
-## Currently
+## 📚 Currently
 
 **Building** · SeatLock's integration and chaos suites, on a machine that can run Docker.
 
