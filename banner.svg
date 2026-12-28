@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Aastha Sehrawat. TypeScript, Node, Postgres, Kafka.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12181f"/>
+      <stop offset="0.62" stop-color="#1b2a28"/>
+      <stop offset="1" stop-color="#33735a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <text x="88" y="162" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="300" fill="#f4f7f5">Aastha Sehrawat</text>
+  <text x="90" y="212" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="300" fill="#c2d0c9" letter-spacing="1.2">TypeScript, Node, Postgres, Kafka</text>
+</svg>
