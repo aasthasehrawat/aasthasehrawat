@@ -26,4 +26,6 @@ If you read one thing, read `docs/adr` in seatlock: why the outbox, why the inve
 
 ## 📚 Currently
 
+**Reading** · fiction. It is the only thing I read that does not have a changelog.
+
 **Learning** · the original papers behind the problems I keep hitting
