@@ -1,21 +1,27 @@
 # Aastha Sehrawat
 
-I build backends where the hard part is one promise holding under load: no ticket sold twice, no order left half-finished. Day to day that is TypeScript and Node, with Postgres, Redis and Kafka doing the parts that are easy to get wrong. At Twenty4X I build contract-management software, and the rest of my time goes into systems I can load-test until they fall over.
+Full-stack engineer. I build software where two people doing the same thing at the same moment would be a disaster: a contract that gets signed twice, a tender that closes while someone is still typing, a seat that sells to two buyers at once. Strange thing to be good at, until you have watched a ticketing site fail at exactly that.
 
-I write the design decision down before the code, which is why the repos below carry ADRs and tradeoff docs rather than a feature list.
+The rest of the time I read. It is how I found out that most of what we call a hard distributed systems problem was solved badly by someone in 1978, and that the original paper is usually shorter than the blog post about it.
 
 ## What I've built
 
 | Repo | What it is | The part worth reading |
 | --- | --- | --- |
-| [seatlock](https://github.com/aasthasehrawat/seatlock) | Flash-sale ticketing. Four Fastify services, a Postgres per service, Kafka with a transactional outbox, Redis for holds and rate limiting. | Stock changes in exactly one guarded SQL statement, so a ticket cannot be sold twice. A hold expires and returns its own stock. There is a k6 stampede test and a chaos script that kills a service mid-purchase. |
-| [interactive-data-storytelling](https://github.com/aasthasehrawat/interactive-data-storytelling) | React and Flask app for chaptered data stories, charts in D3, chapters pushed over WebSockets. | The chart and the prose stay in step as you move through a story, and a story can be edited live. |
-| [YogaFlow-Website](https://github.com/aasthasehrawat/YogaFlow-Website) | A React site for a yoga studio. | [Live here](https://yoga-flow-website.vercel.app). Responsive layout and reusable components, React Router for page structure. |
+| [seatlock](https://github.com/aasthasehrawat/seatlock) | Flash-sale ticketing. Four Fastify services, a Postgres each, Kafka with a transactional outbox, Redis for holds and rate limiting. | Stock moves in exactly one guarded SQL statement, so a ticket cannot be sold twice. A hold that expires puts its own stock back. There is a k6 stampede test running a thousand buyers at a hundred seats, and a chaos script that kills a service mid-purchase. |
+| [interactive-data-storytelling](https://github.com/aasthasehrawat/interactive-data-storytelling) | Chaptered data stories in React and Flask, charts in D3, chapters pushed over WebSockets. | The chart and the paragraph beside it stay in step as you move through a story, and a story can be rewritten while someone is reading it. |
+| [YogaFlow-Website](https://github.com/aasthasehrawat/YogaFlow-Website) | A React site for a yoga studio. | The only one of these you can click and use in ten seconds. Live at yoga-flow-website.vercel.app. |
 
-## What is not done
+## What I'm not claiming
 
-SeatLock's integration, k6 and chaos suites need Docker Desktop with a working WSL2 distro, so a clean clone cannot run them without setup. The data storytelling app persists to JSON files rather than a database.
+SeatLock's integration, k6 and chaos suites want Docker Desktop with a working WSL2 distro, so a clean clone will not run them without setup. The data storytelling app still persists to JSON files instead of a database. Both are on the list, not hidden.
+
+## The contribution graph, being eaten
+
+![A snake eating the contribution graph](https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake.svg)
+
+There is no deeper meaning. It was the only animation I could find that eats something.
 
 ## Where to start
 
-`docs/adr` in seatlock is the honest version of how I think: the outbox, the inventory concurrency model, and why the saga is choreographed rather than orchestrated.
+`docs/adr` in seatlock is the honest version of how I think: why the outbox, why the inventory model is one guarded statement, and why the saga is choreographed rather than orchestrated. If you read one thing, read that.
