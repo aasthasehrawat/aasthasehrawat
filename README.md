@@ -20,7 +20,7 @@ The rest of the time I read. It is how I found out that most of what we call a h
 | [interactive-data-storytelling](https://github.com/aasthasehrawat/interactive-data-storytelling) | Chaptered data stories in React and Flask, D3 charts, WebSocket updates. | Chart and paragraph stay in step, even mid-rewrite. |
 | [YogaFlow-Website](https://github.com/aasthasehrawat/YogaFlow-Website) | A React site for a yoga studio. | The only one you can click and use in ten seconds. Live at yoga-flow-website.vercel.app. |
 
-## 🐍 The snake eats my commits
+## 🐍 The snake eats my commits :(
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake-dark.svg?v=2">
