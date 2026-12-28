@@ -18,7 +18,11 @@ SeatLock's integration, k6 and chaos suites want Docker Desktop with a working W
 
 ## The contribution graph, being eaten
 
-![A snake eating the contribution graph](https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake.svg?v=2">
+  <img alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/aasthasehrawat/aasthasehrawat/output/snake.svg?v=2" width="880">
+</picture>
 
 There is no deeper meaning. It was the only animation I could find that eats something.
 
