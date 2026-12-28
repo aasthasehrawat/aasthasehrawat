@@ -26,6 +26,4 @@ If you read one thing, read `docs/adr` in seatlock: why the outbox, why the inve
 
 ## 📚 Currently
 
-**Building** · SeatLock's integration and chaos suites, on a machine that can run Docker.
-
-**Learning** · The original papers behind the problems I keep hitting.
+**Learning** · the original papers behind the problems I keep hitting
